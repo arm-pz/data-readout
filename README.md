@@ -36,6 +36,8 @@ Writing the pandas, R or SQL that crunches the file — that is `production-code
 npx skills add arm-pz/data-readout --skill data-readout
 ```
 
+Also on ClawHub: https://clawhub.ai/arm-pz/skills/data-readout
+
 Or copy `skills/data-readout/` into your agent's skills directory (`.claude/skills/`, `.agents/skills/`, `.cursor/skills/` or `.qoder/skills/`). With Claude Code plugins, `.claude-plugin/plugin.json` makes the repo installable as a plugin; add it to your marketplace repo as an entry pointing at `arm-pz/data-readout`.
 
 ## Structure
